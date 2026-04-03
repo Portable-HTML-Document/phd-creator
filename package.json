@@ -1,0 +1,14 @@
+{
+  "name": "phd-creator",
+  "version": "1.0.0",
+  "description": "A command-line tool for generating .phd files.",
+  "license": "ISC",
+  "author": "Alison Davi Jastrenski <alisondavi@hotmail.com>",
+  "type": "commonjs",
+  "main": "index.js",
+  "bin": {"phd-creator": "index.js"},
+  "dependencies": {
+    "commander": "^14.0.1",
+    "zip-dir": "^2.0.0"
+  }
+}
